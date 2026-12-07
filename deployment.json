@@ -1,0 +1,9 @@
+{
+  "contract_address": "0x25bD61cc962298f6fE64Bdc1185753185aa4C43D",
+  "deploy_tx": "0x8b7c88c5a35b770ad4726841ee8b01d6d781b515a34e36f19dad56b624247ad4",
+  "chain": "studionet-61999",
+  "demo_tx": "0x09d5d3ba4a103084f77bb38edc984b5ec69d1a8b53819d4ea748e65028cc066d",
+  "demo_claim": "A blockchain is a distributed ledger that records transactions across many computers.",
+  "demo_url": "https://en.wikipedia.org/wiki/Blockchain",
+  "demo_verdict": "SUPPORTED"
+}
