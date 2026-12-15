@@ -39,7 +39,8 @@ result = {"contract_address": addr, "deploy_tx": tx_hash, "chain": "studionet-61
 
 if "--demo" in sys.argv and addr:
     demo_claim = "A blockchain is a distributed ledger that records transactions across many computers."
-    demo_url = "https://en.wikipedia.org/wiki/Blockchain"
+    demo_url = ("https://en.wikipedia.org/wiki/Blockchain\n"
+                "https://www.britannica.com/technology/blockchain")
     west = client.estimate_transaction_fees()
     wfees = {"distribution": west["distribution"], "feeValue": west["feeValue"]}
     print("write fee estimate:", west["feeValue"])
@@ -50,7 +51,8 @@ if "--demo" in sys.argv and addr:
     verdict = client.read_contract(address=addr, function_name="get_verdict", args=[0])
     counts = client.read_contract(address=addr, function_name="get_counts", args=[])
     print("total_claims:", total, "| demo verdict:", verdict, "| counts:", counts)
-    result.update({"demo_tx": wtx, "demo_claim": demo_claim, "demo_url": demo_url, "demo_verdict": str(verdict)})
+    result.update({"demo_tx": wtx, "demo_claim": demo_claim, "demo_url": demo_url, "demo_verdict": str(verdict),
+        "demo_record": client.read_contract(address=addr, function_name="get_claim", args=[0])})
 
 with open(os.path.join(HERE, "deployment.json"), "w") as f:
     json.dump(result, f, indent=2)

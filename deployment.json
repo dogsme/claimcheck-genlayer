@@ -1,9 +1,25 @@
 {
-  "contract_address": "0x25bD61cc962298f6fE64Bdc1185753185aa4C43D",
-  "deploy_tx": "0x8b7c88c5a35b770ad4726841ee8b01d6d781b515a34e36f19dad56b624247ad4",
+  "contract_address": "0xdb797e835210A24813C0aD4BDF635548f180FA7F",
+  "deploy_tx": "0x7bbf4770c842041e38ddf8d44f5d153d6cc41ccd8fa5101dcd3b568035568f89",
   "chain": "studionet-61999",
-  "demo_tx": "0x09d5d3ba4a103084f77bb38edc984b5ec69d1a8b53819d4ea748e65028cc066d",
+  "demo_tx": "0xcd7cf4a24b8a8a84d87ad5763732eaaa69c08b48128e45eea8ac2fbc0d03b847",
   "demo_claim": "A blockchain is a distributed ledger that records transactions across many computers.",
-  "demo_url": "https://en.wikipedia.org/wiki/Blockchain",
-  "demo_verdict": "SUPPORTED"
+  "demo_url": "https://en.wikipedia.org/wiki/Blockchain\nhttps://www.britannica.com/technology/blockchain",
+  "demo_verdict": "SUPPORTED",
+  "demo_record": {
+    "claim": "A blockchain is a distributed ledger that records transactions across many computers.",
+    "contested": false,
+    "created_at": 1797309833,
+    "rounds": 1,
+    "score": 50,
+    "submitter": "0xbD629385FC5352A3cAAe1Aac7743D48a9aF4438C",
+    "updated_at": 1797309833,
+    "verdict": "SUPPORTED",
+    "verdict_history": "SUPPORTED(+50)"
+  },
+  "recheck_tx": "0x26d4abe509f13ed0d867583605326e06a71102eef03125f7dc3eaaaa46761276",
+  "demo_score": 50,
+  "demo_rounds": 2,
+  "demo_verdict_history": "SUPPORTED(+50) > SUPPORTED(+50)",
+  "demo_source_verdicts": "en.wikipedia.org SUPPORTED w=2 with evidence quote; britannica.com INCONCLUSIVE w=2 NONE"
 }

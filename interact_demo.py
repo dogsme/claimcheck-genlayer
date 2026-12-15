@@ -18,7 +18,8 @@ print("contract:", addr)
 print("total_claims before:", client.read_contract(address=addr, function_name="total_claims", args=[]))
 
 claim = "A blockchain is a distributed ledger that records transactions across many computers."
-url = "https://en.wikipedia.org/wiki/Blockchain"
+url = ("https://en.wikipedia.org/wiki/Blockchain\n"
+       "https://www.britannica.com/technology/blockchain")
 est = client.estimate_transaction_fees()
 fees = {"distribution": est["distribution"], "feeValue": est["feeValue"]}
 tx = client.write_contract(address=addr, function_name="submit_claim", args=[claim, url], value=0, fees=fees)
@@ -29,5 +30,6 @@ print("total_claims after:", client.read_contract(address=addr, function_name="t
 print("verdict[0]:", client.read_contract(address=addr, function_name="get_verdict", args=[0]))
 print("record[0]:", client.read_contract(address=addr, function_name="get_claim", args=[0]))
 print("counts:", client.read_contract(address=addr, function_name="get_counts", args=[]))
+print("round[0]:", client.read_contract(address=addr, function_name="get_round", args=[0]))
 dep.update({"demo_tx": tx, "demo_claim": claim, "demo_url": url})
 json.dump(dep, open(os.path.join(HERE, "deployment.json"), "w"), indent=2)
